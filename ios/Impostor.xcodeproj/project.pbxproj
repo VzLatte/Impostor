@@ -1,0 +1,22 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {
+    isa = PBXFileReference;
+    lastKnownFileType = folder;
+    name = Classes;
+    path = "";
+    sourceTree = "<group>";
+  };
+  hasScannedForEncodings = 0;
+  knownRegions = (
+    en_US
+  );
+  mainGroup = 0;
+  productRefGroup = 0;
+  projectDirPath = "";
+  projectRoot = "";
+  targets = (
+    Impostor
+  );
+}
